@@ -1,0 +1,26 @@
+[
+  {
+    "number": "#01",
+    "title": "Aluminum Foldable Desk Phone Stand",
+    "category": "Study & Desk",
+    "priceTag": "RM 29.90",
+    "imageUrl": "./assets/images/sample-01.svg",
+    "affiliateUrl": "https://s.shopee.com.my/A0006Rhyxq"
+  },
+  {
+    "number": "#02",
+    "title": "USB-C Motion Sensor LED Light Bar (40cm)",
+    "category": "Hostel & Dorm",
+    "priceTag": "RM 24.50",
+    "imageUrl": "./assets/images/sample-02.svg",
+    "affiliateUrl": "https://s.shopee.com.my/A0006Rhyxq"
+  },
+  {
+    "number": "#03",
+    "title": "Insulated Stainless Gym Shaker Bottle 700ml",
+    "category": "Student Fitness",
+    "priceTag": "RM 39.90",
+    "imageUrl": "./assets/images/sample-03.svg",
+    "affiliateUrl": "https://s.shopee.com.my/A0006Rhyxq"
+  }
+]

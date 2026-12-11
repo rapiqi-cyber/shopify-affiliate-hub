@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="Insulated Stainless Gym Shaker Bottle 700ml">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#27272a"/>
+      <stop offset="100%" stop-color="#18181b"/>
+    </linearGradient>
+    <linearGradient id="bottle" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3f3f46"/>
+      <stop offset="45%" stop-color="#52525b"/>
+      <stop offset="100%" stop-color="#27272a"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg3)"/>
+  <ellipse cx="300" cy="472" rx="108" ry="20" fill="#000000" opacity="0.45"/>
+  <path d="M262 128 C262 96 338 96 338 128" fill="none" stroke="#e4e4e7" stroke-width="14" stroke-linecap="round"/>
+  <rect x="218" y="130" width="164" height="58" rx="16" fill="#ee4d2d"/>
+  <rect x="272" y="114" width="56" height="28" rx="8" fill="#09090b"/>
+  <path d="M222 188 L378 188 L364 446 C363 460 351 468 336 468 L264 468 C249 468 237 460 236 446 Z" fill="url(#bottle)" stroke="#71717a" stroke-width="3"/>
+  <rect x="234" y="254" width="132" height="10" rx="5" fill="#ee4d2d"/>
+  <line x1="336" y1="296" x2="356" y2="296" stroke="#a1a1aa" stroke-width="4" stroke-linecap="round"/>
+  <line x1="336" y1="332" x2="352" y2="332" stroke="#a1a1aa" stroke-width="4" stroke-linecap="round"/>
+  <line x1="336" y1="368" x2="354" y2="368" stroke="#a1a1aa" stroke-width="4" stroke-linecap="round"/>
+  <text x="300" y="535" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#a1a1aa">SAMPLE #03 · STUDENT FITNESS</text>
+</svg>

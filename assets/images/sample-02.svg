@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="USB-C Motion Sensor LED Light Bar">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#18181b"/>
+      <stop offset="100%" stop-color="#27272a"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef08a" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#fef08a" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg2)"/>
+  <!-- Warm ambient light beam -->
+  <polygon points="115,248 485,248 545,480 55,480" fill="url(#glow)"/>
+  <!-- Aluminum LED housing -->
+  <rect x="96" y="210" width="408" height="40" rx="14" fill="#e4e4e7"/>
+  <rect x="108" y="242" width="384" height="10" rx="5" fill="#fef9c3"/>
+  <!-- Motion sensor dome -->
+  <circle cx="152" cy="230" r="10" fill="#ffffff" stroke="#a1a1aa" stroke-width="3"/>
+  <!-- USB-C port detail -->
+  <rect x="466" y="225" width="18" height="10" rx="4" fill="#3f3f46"/>
+  <text x="300" y="535" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#e4e4e7">SAMPLE #02 · HOSTEL &amp; DORM</text>
+</svg>
